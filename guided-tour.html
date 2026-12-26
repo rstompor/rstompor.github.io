@@ -1,0 +1,408 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+        "http://www.w3.org/TR/html4/loose.dtd">
+
+<html>
+
+<head>
+	<title>Radek Stompor's Home Page</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<link rel="stylesheet" href="style/mainsheet.css" type="text/css" href="CSS/home.css">
+	<meta name="keywords" content="Radek Stompor">
+</head>
+
+<body>
+
+<table align="center" border="2" cellpadding="10" cellspacing="0" width="750">
+<tbody>
+
+<tr><td>
+
+<font size = 2pt>
+
+<A NAME="0"></A>
+<br>
+    	<h2>R. Stompor - Selected publications (a quick guided tour)</h2>
+<br>
+
+<center>
+  			 |&nbsp;<a href="cv_short.html">Curriculum Vitea</a> &nbsp;|&nbsp; <a href="index.html">Home</a>&nbsp;|
+    	</center>
+<br>
+
+<a NAME = '1'></a>
+
+<h3>Publications</h3>
+
+<left>
+<table width=375 border=1 cellpadding=10 cellspacing=0>
+        <tbody>
+	
+	<td width=375 valign=top align=left class="over1">
+	<font size = 2pt>
+
+For the complete listings, choose one of the following links, 
+<ul>
+<li>
+<a href = "https://scixplorer.org/search?ads_compat=1&fq=%7B%21type%3Daqp+v%3D%24fq_database%7D&fq_database=%28database%3A%22astronomy%22+OR+database%3A%22physics%22%29&p=1&q=author%3A%22stompor%2C+r%22&sort=date+desc&d=astrophysics"> ALL</a></li> 
+<li><a href = "https://scixplorer.org/search?ads_compat=1&d=astrophysics&fq=%7B%21type%3Daqp+v%3D%24fq_database%7D&fq=%7B%21type%3Daqp+v%3D%24fq_property%7D&fq_database=(database%3A%22astronomy%22+OR+database%3A%22physics%22)&fq_property=(property%3A%22refereed%22)&p=1&q=author%3A%22stompor%2C+r%22&sort=date+desc">REFEREED</a></small></li>
+<li><a href= "https://scholar.google.com/citations?user=6KTbGPIAAAAJ&hl=en">Google scholar</a></li>
+</ul>
+<br>
+For selected papers with a commentary read on ...
+</font>
+</td>
+</tbody>
+</table>
+</left>
+<br>
+<h3>Preambule</h3>
+<br>
+<h5> I have been mostly working on analysis of the CMB data sets, developing new techniques and their implementations (see <b>Methodological</b> papers below) and applying those to the real data (see <b>Science results</b> papers below). My work spans the period of over 30 years going back to pre-<i>COBE</i> days, notably, South Pole and MAX experiments, followed by <i>COBE</i> and MAXIMA, BOOMERANG-NA, MAXIPOL, EBEX, PLANCK, POLARBEAR, CMB-S4, and, now, Simons Observatory and LiteBIRD. 
+</h5>
+<br>
+<hr>
+
+<p>Below I provide an annotated list of some personal favorites covering a representative range of topics which I have worked during that and listed in a chronological order (the oldest first for each category) and with a brief, personal take on their content, contribution, and (perceived) impact.</p>    
+
+<center>
+<table width=360 border=1 cellpadding=10 cellspacing=0>
+        <tbody>
+	
+	<td width=360 valign=top align=left class="over1">
+	<font size = 2pt>
+<p>
+<h6>Quick short cuts:</h6>
+<ul>
+<li> <a href = "#2">Methodological papers</a>
+<menu>
+<ul>
+<li><a href = "#2">map-making</a></li>
+<li><a href = "#3">component separation</a></li>
+<li><a href = "#4">systematic effects mitigation</a></li>
+<li><a href = "#5">power spectrum estimators</a></li>
+<li><a href = "#6">lensing</a></li>
+</ul>
+</menu>
+</li>
+<li><a href = "#7">Forecasts</a></li>
+<li><a href = "#8">Science results</a></li>
+</ul>
+</p>
+</font>
+</td>
+</tbody>
+</table>
+</center>
+<br>
+
+<h3>Selected papers with a commentary</h3>
+
+<a NAME = '2'></a>
+
+<h1>Methodological</h1>
+
+<menu>
+
+<h6>Map-making</h6>
+
+<menu>
+
+<h6>Stompor, R., Balbi, A., Borrill, J. D., et al., Making maps of the cosmic microwave background: The MAXIMA example, <i> Physical Review D</i>,<b> 65</b>, (2001), <a href = "https://arxiv.org/abs/arXiv:astro-ph/0106451\">arXiv:astro-ph/0106451</a>.</h6>
+
+<p> -- The MAXIMA experiment map-making paper and a basis for the science results in <b><i>Hanany et al (2000)</i></b>. It provides one of the first (if not the first) in-depth description of advanced application of maximum likelihood map-making formalism to data of an actual experiment, introducing a number of new (at that time) concepts and techniques, including gap-filling, extra (meta) pixels, template deprojection, and implementing an advanced iterative time-domain noise estimation (following the blueprint from <a href = "https://scixplorer.org/abs/2000MNRAS.312...89F/abstract"> Ferreira &amp; Jaffe</a> and first map-level 'null tests'. These ideas continue being used in the field in many applications. 
+</p>
+
+<h6>Poletti, D., Fabbian, G., Le Jeune, M., et al., Making maps of cosmic microwave background polarization for B-mode studies: the POLARBEAR example, <i> Astronomy and Astrophysics</i>,<b> 600</b>, (2017), <a href = "https://arxiv.org/abs/arXiv:1608.01624\">arXiv:1608.01624</a>.</h6>
+
+<p> -- proposes a general, unified map-making formalism which includes as special cases different unbiased map-makers discussed in the CMB literature (with a notable exception of pair-differencing at that time which was only integrated in this big picture recently, see <b><i>Biquard et al, (2025)</i></b>), including maximum-likelihood, generalized least square, and destripers, showing that their differences are merely due to a deprojection different templates or an application of different weights to the time-domain samples. In particular, it reformulates the destriping technique, introducing a 'single step' destriper algorithm, which is algebraically fully equivalent to the standard two-step implementation, at least whenever the latter can be applied, but can be computationally more efficient and sometimes more general (see <b><i>Sohn et al (2026)</i></b>). 
+<br>
+Last but not least, the paper describes the analysis of the 2 year POLARBEAR data starting from the unbiased map-making complementary to the baseline analysis, <b><i>POLARBEAR Collaboration (2014)</i></b>, which used the 'filter-and-bin' approach. More on all these aspects in <a href ="https://theses.fr/2016USPCC274"> Davide's PhD thesis !</a>
+</p>
+
+<h6>Biquard, S., Errard, J., Stompor, R., Recovering unbiased CMB polarization maps using modern ground-based experiments with minimal assumptions about atmospheric emission, <i> Physical Review D</i>,<b> 112</b>, (2025), <a href = "https://arxiv.org/abs/arXiv:2509.16302\">arXiv:2509.16302</a> </h6>
+
+<p> -- discusses the pair diferencing as an viable map-making approach for analysis of CMB data from ground-based experiments, in particular in combination with quickly rotating polarization modulator. Incidentally, shows that pair-differencing can be seen as a general generalized least square map-making, as introduced in <b><i>Poletti et al. (2018)</i></b>, where the marginalization is performed on the total intensity signal in time domain irrespectively of its origins. The marginalization, unavoidably fully degenerate for a single detector, can be performed if two co-pointing polarisation-sensitive detectors with different polarization angle are present. This is one of the chapters of <a href = "https://theses.fr/2025UNIP7130">Simon's PhD thesis.</a></p>
+
+<h6>Sohn, W., Biquard, S., Errard, J., Stompor, R., Robust CMB polarization mapmaking with a rotating half-wave plate, <i> Physical Review D</i>,<b> 114</b>, (2026), <a href = "https://arxiv.org/abs/arXiv:2606.31720\">arXiv:2606.31720</a>.</h6>
+
+<p> -- the paper introduces a novel maximum-likelihood polarization map-maker which takes a full advantage of the presence of a quickly rotating polarization modulator. In doing so it capitalizes on the observation of Biquard et al (2025) concerning the GLS formulation of the pair-differencing approach and marginalizes over time domain total intensity signals which are constant on sufficiently short timescales (as compared to the polariser rotation period). This allows for a recovery of a map from data of each detector separately. We demonstrate how the map-maker performed in the cases of strongly correlated time-domain noises such as those due to the (unpolarized) atmospheric emission.</p>
+
+
+
+<hr>
+
+<h6>Szydlarski, M., Grigori, L., Stompor, R., Accelerating the cosmic microwave background map-making procedure through preconditioning, <i> Astronomy and Astrophysics</i>,<b> 572</b>, (2014), <a href = "https://arxiv.org/abs/arXiv:1408.3048\">arXiv:1408.3048</a>.</h6> 
+
+<p> -- it is an algorithmic paper introducing new advanced preconditioners for the map-making problem proposed and successfully validated in some other applications and demonstrating their potential impact on the efficiency of the map-making solvers. These ideas are now used in a number of contexts and in particular were implemented in a high performance map-making software, <tt>MAPPRAISER</tt>, by <b><i>El Bouhargani et al (2022).</i></b>
+</p>
+
+<hr>
+
+<h6>El Bouhargani, H., Jamal, A., Beck, D., Errard, J., Grigori, L., Stompor, R., MAPPRAISER: A massively parallel map-making framework for multi-kilo pixel CMB experiments, <i> Astronomy and Computing</i>,<b> 39</b>, (2022), <a href = "https://arxiv.org/abs/arXiv:2112.03370\">arXiv:2112.03370</a>.</h6>
+
+
+<h6>Cantalupo, C. M., Borrill, J. D., Jaffe, A. H., Kisner, T. S., Stompor, R., MADmap: A Massively Parallel Maximum Likelihood Cosmic Microwave Background Map-maker, <i> The Astrophysical Journal Supplement Series</i>,<b> 187</b>, 227, (2010), <a href = "https://arxiv.org/abs/arXiv:0906.1775\">arXiv:0906.1775</a>.</h6>
+
+<p> -- these two papers describe two different, high performance, massively parallel implementations of map-making solvers, referred to as <tt>MADmap</tt> and <a href = "https://github.com/B3Dcmb/midapack/tree/master/mappraiser"><tt>MAPPRAISER</tt></a> respectively, with <b><i>Cantalupo et al (2010)</i></b> implementing 'classic' ideas as, e.g., in <b><i>Stompor et al (2001)</i></b> and <b><i>El Bouhargani et al (2022)</i></b> rehashing them in the spirit of <b><i>Poletti et al (2017)</i></b>. This former work is a main outcome of the now defunct <i>MADCAP</i> effort led by J. Borrill at Berkeley Lab. This latter work in particular includes two-level preconditioners of  <b><i>Szydlarski et al (2014)</i></b> but uses the Lanczos solver to compute the deflation space and advanced hand-coded butterfly communication scheme adapted for irregular communication patterns (see never published (!), <a href = "./scalable-map-making-communication.pdf">Cargemel, Grigori , Stompor, 2013</a>), thus solving the communication bottleneck found in <b><i>Cantalupo et al (2010)</i></b> allowing the code to scale to extreme concurrencies ! 
+<br>
+Remarkably the <a = href = "https://github.com/B3Dcmb/midapack/tree/master/mappraiser"><tt>MAPPRAISER</tt></a> map-making solver with the two-level preconditioner can converge essentially in a single iteration. The downside is the precomputation time needed for running the Lanczos solver. Still the gains can be significant if the same system (or nearly so) is to be solved multiple times. (For some cute ways of hiding this extra cost in some applications check <a href="https://scixplorer.org/abs/2020A%26A...638A..73P/abstract">Papez&#774;, Grigori, Stompor (2020).</a>) 
+<br>
+<a href = "https://github.com/B3Dcmb/midapack/tree/master/mappraiser"><tt>MAPPRAISER</tt></a> was developed by Hamza as part of <a href = "https://theses.fr/2021UNIP7238">his PhD work</a> capitalizing on the functionality of the <tt>MIDAPACK</tt> Library (Microwave Data Analysis PACKage - <a href = "https://github.com/B3Dcmb/midapack/">[github]</a> or <a href = "./midapack/docs/index.html">[old fashioned docs]</a>).
+<br>
+Both software packages were on the cutting edge of high performance computing in the CMB data analysis, scaling very well with a number of <tt>MPI</tt> processes to many tens of thousands of those saturating the supercomputers available to us at that time.
+</p>
+
+<p>
+<a href = "#1">Back to the Main menu</a>
+</p>
+
+</menu>
+
+<a NAME = '3'></a>
+
+<h6>Component separation:</h6>
+
+<menu>
+
+<h6>Stompor, R., Leach, S., Stivoli, F., Baccigalupi, C., Maximum likelihood algorithm for parametric component separation in cosmic microwave background experiments, <i> Monthly Notices of the Royal Astronomical Society</i>,<b> 392</b>, 232, (2009), <a href = "https://arxiv.org/abs/arXiv:0804.2645\">arXiv:0804.2645</a>.</h6>
+
+<p> -- a new perspective (well at that time) on the parametric component separation technique, showing how it could be split into two steps separating the 'difficult' non-linear part, the estimation of the spectral parameters, from an 'easy' linear problem, and akin to the map-making, solving for the sky components. This simplifies some of the numerical approaches and turns out to be particularly useful in the view of introducing extra (non-linear) parameters describing instrumental effects, e.g., <b><i>Verg&egrave;s et al (2021)</i></b>, <b><i>Jost et al (2023)</i></b>, <b><i>Tsang King Sang et al (2026).</i></b>
+</p>
+
+<h6>Stompor, R., Errard, J., Poletti, D., Forecasting performance of CMB experiments in the presence of complex foreground contaminations, <i> Physical Review D</i>,<b> 94</b>, (2016), <a href = "https://arxiv.org/abs/arXiv:1609.03807\">arXiv:1609.03807</a>.</h6>
+
+<p> -- it describes a computationally efficient framework for forecasting the performance of the parametric component separation procedure including both systematic and statistical errors. It builds on the formalism of <b><i>Stompor et al (2009)</i></b> and brings a new level of realism in the forecasting business.
+</p>
+
+<h6>Rizzieri, A., Errard, J., Stompor, R., Validating a main beam treatment of parametric, pixel-based component separation in the context of CMB observations, <i> Physical Review D</i>,<b> 111</b>, (2025), <a href = "https://arxiv.org/abs/arXiv:2409.12944\">arXiv:2409.12944</a>.</h6>
+
+<p> -- it address a key issue for any component separation technique applied in pixel domain. It shows that while it possible to treat the beams accurately it comes at the costs, and the gains are mostly for the dust recovery and no so much for the CMB ... But yep the details are more exciting and can be fully appreciated in <a href = "https://theses.fr/2024UNIP7118">Arianna's PhD thesis.</a>
+</p>
+
+<hr>
+
+<h6>Leloup, C., Errard, J., Stompor, R., Nonparametric maximum likelihood component separation for CMB polarization data, <i> Physical Review D</i>,<b> 108</b>, (2023), <a href = "https://arxiv.org/abs/arXiv:2308.03412\">arXiv:2308.03412</a>.</h6>
+
+<p> -- while I dabbled in the non-parametric (meaning assuming no parametrisation for component scaling laws) methods early on, e.g., <a href = "https://scixplorer.org/abs/2006MNRAS.372..615S/abstract"> <b><i>Stivoli et al (2006)</i></b></a> or <a href = "https://scixplorer.org/abs/2008A%26A...491..597L/abstract"><b><i>Leach et al (2008)</b></i></a>, I found them somewhat "unprincipled" and abandoned them for the parametric ones. This paper shows that I had come the full circle in this respect and studies the role and assumptions needed in the component separation problem. And all within the maximum likelihood framework - a "principled" take then ! The "minimal assumptions", as proposed, do allow to solve the problem but does not, unfortunately ensures that the solution is unbiased. Somewhat disappointing but shows how the assumptions really determine the outcome here ! And probably not the end of the road here yet !
+</p>
+
+<h6>Morshed, M., Rizzieri, A., Leloup, C., Errard, J., Stompor, R., Pixel domain implementation of the minimally informed CMB map foreground cleaning method, <i> Physical Review D</i>,<b> 110</b>, (2024), <a href = "https://arxiv.org/abs/arXiv:2405.18365\">arXiv:2405.18365</a>.</h6>
+
+<p> -- a real <i>tour de force</i> of numerical algorithms and their implementation and a <a href ="https://theses.fr/2024UNIP7120">PhD work of Magdy</a>. This is an HPC implementation of <b><i>Leloup et al (2023)</i></b> ideas in pixel domain allowing for spatial variability of foreground properties. 
+</p>
+
+<p>
+<a href = "#1">Back to the Main menu</a>
+</p>
+
+</menu>
+
+<a NAME = '4'></a>
+
+<h6>Systematic effects mitigation</h6>
+
+<menu> 
+
+<h6>Errard, J., Stompor, R., Astrophysical foregrounds and primordial tensor-to-scalar ratio constraints from cosmic microwave background B-mode polarization observations, <i> Physical Review D</i>,<b> 85</b>, (2012), <a href = "https://arxiv.org/abs/arXiv:1203.5285\">arXiv:1203.5285</a>.</h6>
+
+<p> -- an early venture into the 'principled' instrumental systematics treatment with a focus on relative gains showing how fragile the component separation can be if no mitigation measures are adopted. Part of <a href = "https://theses.fr/2012PA077260">Josquin's PhD work<a>.
+
+<h6>Vergès, C., Errard, J., Stompor, R., Framework for analysis of next generation, polarized CMB data sets in the presence of Galactic foregrounds and systematic effects, <i> Physical Review D</i>,<b> 103</b>, (2021), <a href = "https://arxiv.org/abs/arXiv:2009.07814\">arXiv:2009.07814</a>.</h6>
+
+<p>-- and here almost 10 years on an advanced approach,  mitigating the effects due to a fast-rotating half-wave plate (HWP). All within the maximum likelihood framework and with well defined assumptions. It shows that implementing this in practice calls for a redefinition of the map-making problem in a way that no HWP model is needed at that stage and leaving all its modelling to the component separation stage. This in turn also needs to be generalized to act on the redefined sky objects, issued from the map-making, which are a priori unknown, linear combinations of the original sky <i>Q</i> and <i>U</i> parameters. This is a core of <a href = "https://theses.fr/2020UNIP7092"> Clara's PhD thesis work.</a></p>
+
+<h6>Jost, B., Errard, J., Stompor, R., Characterizing cosmic birefringence in the presence of Galactic foregrounds and instrumental systematic effects, <i> Physical Review D</i>,<b> 108</b>, (2023), <a href = "https://arxiv.org/abs/arXiv:2212.08007\">arXiv:2212.08007</a>.</h6>
+
+<p> -- yet another example of systematic effect mitigation on the component separation step. This time the systematic in question is polarization angle constant offset, which is allowed to be different for different frequency channels. The map-making proceeds as always just that the maps mix <i>Q</i> and <i>U</i> Stokes parameters. We show that the mixing can be corrected for and the relative effective angles of the maps tightly constrained up to an only a single common global angle which remains fully unknown and needs to be fixed via some calibration procedure or extra assumptions. Incidentally, we also show that this last uncertainty while preventing us from detecting the birefringence angle, does not really affect the detection of primordial B-modes. This work is part of <a href = "https://theses.fr/2022UNIP7317"> Baptiste's PhD thesis.</a></p>
+
+<h6>Tsang King Sang, E., Errard, J., Biquard, S., et al., Half-wave-plate nonidealities propagated to component-separated CMB <inline-formula><mml:math><mml:mrow><mml:mi>B</mml:mi></mml:mrow></mml:math></inline-formula> modes, <i> Physical Review D</i>,<b> 114</b>, (2026), <a href = "https://arxiv.org/abs/arXiv:2603.19154\">arXiv:2603.19154</a>.</h6>
+
+<p>-- another look at the HWP problem, this time using more advanced simulations for which there is no a priori any simple HWP model. The method of <b><i>Verg&egrave;s et al (2021)</i></b> still does the best even though it uses an approximate HWP model instead. This therefore unavoidably generates some residuals that start limiting any detection of the tensor--to--scalar ratio, <i>r</i>. This is found to be below but close to the level aimed at by the next generation of experiments, i.e., on the level of <i>r</i> ~ 10<sup>-3</sup>. So far, so good but this may not last into the future ... This is part of <a href = "https://theses.fr/s379916">Ema's PhD work</a>.</p>
+
+
+<p>
+<a href = "#1">Back to the Main menu</a>
+</p>
+
+</menu>
+
+<a NAME = '5'></a>
+
+<h6>Power spectrum estimators</h6>
+
+<menu>
+
+<h6>Grain, J., Tristram, M., Stompor, R., Polarized CMB power spectrum estimation using the pure pseudo-cross-spectrum approach, <i> Physical Review D</i>,<b> 79</b>, (2009), <a href = "https://arxiv.org/abs/arXiv:0903.2350\">arXiv:0903.2350</a>.</h6>
+
+
+<h6>Grain, J., Tristram, M., Stompor, R., CMB EB and TB cross-spectrum estimation via pseudospectrum techniques, <i> Physical Review D</i>,<b> 86</b>, (2012), <a href = "https://arxiv.org/abs/arXiv:1207.5344\">arXiv:1207.5344</a>.</h6>
+
+<p> -- with Julien and Matt we generalized and implemented the approach by Kendrick Smith and Mathias Zaldarriaga of suppressing the <i>E-B</i> leakage in power spectrum estimators based on pseudo-spectra. This work resulted in a few papers, two of which are listed here. The first described the generalization of the original procedure to the cross-spectra and discussed a number of technical issues, in particular, the impact of the apodization on the method performance. This resulted in the software called <a href ="https://github.com/Magwos/Xpure_fork"><tt>xPure</tt></a>, now mostly forgotten and displaced by its Python equivalent <a href = "https://github.com/LSSTDESC/NaMaster"><tt>naMASTER</tt></a>. Yet to the best of my knowledge <tt>xPURE</tt> is still the only working implementation, which can optimize the apodization -- what can have important (if not dominant) effect) in cases of complex masks. See e.g., <a href = "https://scixplorer.org/abs/2013PhRvD..88b3524F/abstract">Fert\&eacute; et al (2013)</a> or more recent look at that in <a href = "https://theses.fr/2024UNIP7120">Magdy's thesis.</a>
+<br>
+The second paper discusses the generalization of these ideas for non-standard CMB spectra which years on turn out to be relevant for the now hot topic of birefringence.
+</p>
+
+<hr>
+
+<h6>Ducrocq, G., Chopin, N., Errard, J., Stompor, R., Improved Gibbs samplers for cosmic microwave background power spectrum estimation, <i> Physical Review D</i>,<b> 105</b>, (2022), <a href = "https://arxiv.org/abs/arXiv:2111.07664">arXiv:2111.07664</a>.</h6>
+
+
+<p> -- a series of interesting improvements to our standard Monte Carlo Markov Chain samplers applied in the context of the CMB polarized spectra estimation, but also a new perspective on more meaningful comparison metrics and performance assessment. A basis for some technical tricks in some of our component separation codes, e.g., <b><i>Morshed et al 2023</i></b> and also a topic of <a href = "https://theses.fr/2022IPPAG001">a PhD thesis in statistics by Gabriel.</a>
+</p>
+
+<p>
+<a href = "#1">Back to the Main menu</a>
+</p>
+
+</menu>
+
+<a NAME = '6'></a>
+
+<h6>Lensing</h6>
+
+<menu>
+
+<h6>Stompor, R., Efstathiou, G., Gravitational lensing of cosmic microwave background anisotropies and cosmological parameter estimation, <i> Monthly Notices of the Royal Astronomical Society</i>,<b> 302</b>, 747, (1999), <a href = "https://arxiv.org/abs/arXiv:astro-ph/9805294\">arXiv:astro-ph/9805294</a>.</h6>
+
+<p> -- CMB lensing as a tool to break the late-time degeneracy in the Universe between the cosmological constant (or dark energy) and the curvature. And yes and early foray, largely forgotten, into the differentiability issues of the CMB spectra ...
+</p>
+
+<h6>Fabbian, G., Stompor, R., High-precision simulations of the weak lensing effect on cosmic microwave background polarization, <i> Astronomy and Astrophysics</i>,<b> 556</b>, (2013), <a href = "https://arxiv.org/abs/arXiv:1303.6550\">arXiv:1303.6550</a>.</h6>
+
+<p> -- addressed some key precision issues in CMB lensing simulations, also explaining the scale coupling and many other effects usually swept under the carpet. The technology (brute force extreme-resolution sims capitalizing on the  <tt>S<sup>2</sup>HAT</tt> software <a href = "https://github.com/B3Dcmb/s2hat">[github]</a> or <a href = "https://apc.u-paris.fr/~radek/s2hat_true.html"> [old fashioned docs]</a> ) may be somewhat outdated but the results still stand ! (Check <a href= "https://theses.fr/2013PA077279">Giulio's PhD thesis</a> for more on that <small> and many other cool things ! </small>!)
+</p>
+
+<h6>Beck, D., Errard, J., Stompor, R., Impact of polarized galactic foreground emission on CMB lensing reconstruction and delensing of B-modes, <i> Journal of Cosmology and Astroparticle Physics</i>,<b> 2020</b>, (2020), <a href = "https://arxiv.org/abs/arXiv:2001.02641\">arXiv:2001.02641</a>.</h6>
+
+<p> -- a pioneering paper on impact of residuals due to component separation on CMB lensing reconstruction and delensing and a core chapter of <a href = "https://theses.fr/2019UNIP7022"> Dominic's PhD thesis</a>.
+</p>
+
+<h6>Adachi, S., Aguilar Faúndez, M. A. O., Akiba, Y., et al., Internal Delensing of Cosmic Microwave Background Polarization B -Modes with the POLARBEAR Experiment, <i> Physical Review Letters</i>,<b> 124</b>, (2020), <a href = "https://arxiv.org/abs/arXiv:1909.13832\">arXiv:1909.13832</a>.</h6>
+
+<p> -- and the first demonstration of the internal delensing in action as applied to the POLARBEAR data. Timely and so cool !
+</p>
+
+<p>
+<a href = "#1">Back to the Main menu</a>
+</p>
+
+</menu>
+
+</menu>
+
+<a NAME = '7'></a>
+
+<h1>Forecasts</h1>
+
+<menu>
+
+<h6>Ade, P., Aguirre, J., Ahmed, Z., et al., The Simons Observatory: science goals and forecasts, <i> Journal of Cosmology and Astroparticle Physics</i>,<b> 2019</b>, (2019), <a href = "https://arxiv.org/abs/arXiv:1808.07445\">arXiv:1808.07445</a>.</h6>
+
+<h6>Abitbol, M., Abril-Cabezas, I., Adachi, S., et al., The Simons Observatory: science goals and forecasts for the enhanced Large Aperture Telescope, <i> Journal of Cosmology and Astroparticle Physics</i>,<b> 2025</b>, (2025), <a href = "https://arxiv.org/abs/arXiv:2503.00636\">arXiv:2503.00636</a>.</h6>
+
+<h6>Abril-Cabezas, I., Adachi, S., Ade, P., et al., The Simons Observatory: forecasted constraints on primordial gravitational waves with the expanded array of Small Aperture Telescopes, <i> Journal of Cosmology and Astroparticle Physics</i>,<b> 2026</b>, (2026), <a href = "https://arxiv.org/abs/arXiv:2512.15833\">arXiv:2512.15833</a>.</h6>
+
+
+<p> -- forecasts for different renditions of the Simons Observatory experiment almost 10 years apart: from the baseline setup of 2016 to its advanced version in mid 2020s. I have been involved in the Simons Observatory experiment since its beginnings in 2016 and these three papers results from this work. Big science from big teams ... Still to come as of today, but the wait is not so long anymore and the prospects quite exciting ...
+</p>
+
+<hr>
+
+<h6>LiteBIRD Collaboration, Allys, E., Arnold, K., et al., Probing cosmic inflation with the LiteBIRD cosmic microwave background polarization survey, <i> Progress of Theoretical and Experimental Physics</i>,<b> 2023</b>, (2023), <a href = "https://arxiv.org/abs/arXiv:2202.02773\">arXiv:2202.02773</a>.</h6>
+
+<p> -- another big project over 10 years in making and still decade(s) to go ! The major forecasting paper for the JAXA-led satellite mission, LiteBIRD. Somewhat outdated already now but still gives a good idea where the project is heading. Have been involved in LiteBIRD since 2014, as arguably the very first European collaborator, at the times when it was a big NO NO in Europe ...  Now those days are soundly forgotten and Europe is the second largest (after Japan) contributor though the funding is still scarce ... 
+</p>
+
+<hr>
+
+<h6>Abazajian, K., Addison, G. E., Adshead, P., et al., CMB-S4: Forecasting Constraints on Primordial Gravitational Waves, <i> The Astrophysical Journal</i>,<b> 926</b>, (2022), <a href = "https://arxiv.org/abs/arXiv:2008.12619\">arXiv:2008.12619</a>.</h6>
+
+<p> -- ~10 years of involvement and little to show for it ! But this forecasting paper from the now defunct CMB-S4 collaboration still stands tall. <i>CMB-S4</i> was supposed to be an ultimate 4<sup>th</sup> generation ground based experiment and while it is a project no more the forecasts (as in this paper and some others !) still show what could be done beyond the current efforts ... 
+</p>
+
+<p>
+<a href = "#1">Back to the Main menu</a>
+</p>
+
+</menu>
+
+<a NAME = '8'></a>
+
+<h1>Science results:</h1>
+
+<menu>
+
+<h6>Stompor, R., Go&#769;rski, K. M., Banday, A. J., COBE-DMR normalization for inflationary flat dark matter models, <i> Monthly Notices of the Royal Astronomical Society</i>,<b> 277</b>, 1234, (1995), <a href = "https://arxiv.org/abs/arXiv:astro-ph/9506088\">arXiv:astro-ph/9506088</a>.</h6>
+
+<p> -- we used the <i>COBE</i>-DMR data to fix the amplitude of the primordial power spectrum of the scalar perturbations and used those to compare different cosmological models with the information on smaller scales. Things were getting tough for the then-dominating critical density models, and the cosmological constant was already in the air ! But no smoking gun yet !
+</p>
+
+<h6>Stompor, R., Banday, A. J., Go&#769;rski, K. M., Flat Dark Matter--dominated Models with Hybrid Adiabatic Plus Isocurvature Initial Conditions, <i> The Astrophysical Journal</i>,<b> 463</b>, (1996), <a href = "https://arxiv.org/abs/arXiv:astro-ph/9511087\">arXiv:astro-ph/9511087</a>.</h6>
+
+<p> -- to the dismay of the APJ Editor at that time who made multiple attempts to reject this paper prior to the referee report, the paper was not only strongly supported by the referee but initiated small but important following and opened some questions still of importance today. The search for the isocurvature modes, however subdominant, is still very much on !
+</p>
+
+
+<h6>Hanany, S., Ade, P., Balbi, A., et al., MAXIMA-1: A Measurement of the Cosmic Microwave Background Anisotropy on Angular Scales of 10'-5°, <i> The Astrophysical Journal Letters</i>,<b> 545</b>, L9, (2000), <a href = "https://arxiv.org/abs/arXiv:astro-ph/0005123\">arXiv:astro-ph/0005123</a>.</h6>
+
+<p> -- detecting the first peak of the total intensity anisotropy spectrum was the next big thing after <i>COBE</i> and detected convincingly by MAXIMA (as described in this paper) as well as BOOMERANG and TOCO. The small research teams were still ruling the field !
+</p>
+
+<h6>Planck Collaboration, Ade, P. A. R., Aghanim, N., et al., Planck 2015 results. XIII. Cosmological parameters, <i> Astronomy and Astrophysics</i>,<b> 594</b>, (2016), <a href = "https://arxiv.org/abs/arXiv:1502.01589\">arXiv:1502.01589</a>.</h6>
+
+<p> -- major results from Planck and one of the most quoted papers ever (I guess) with an impact on cosmology and modern physics which is difficult to overemphasize. A huge result from a huge team ! The sign that the wheels of change were already in motion !
+The outcome of my 20 year-long involvement in the mission, starting from COBRAS/SAMBA days in mid 1990 ...
+</p>
+
+<h6>Polarbear Collaboration, Ade, P. A. R., Akiba, Y., et al., A Measurement of the Cosmic Microwave Background B-mode Polarization Power Spectrum at Sub-degree Scales with POLARBEAR, <i> The Astrophysical Journal</i>,<b> 794</b>, (2014), <a href = "https://arxiv.org/abs/arXiv:1403.2369">arXiv:1403.2369</a>.</h6>
+
+<p>-- the paper describes strong evidence for the non-zero B-mode power on degree-scales on the level as expected for the lensing generated signal. Not only strong hint that the field was reaching the maturity needed to go after the primordial signal but also a great consistency test for standard cosmology ! And yet another major science result by a small team. Many more details about this result and the POLARBEAR data analysis can be found out in <a href = "https://theses.fr/2015USPCC154"> Julien's PhD thesis.</a> 
+<br>
+Check also <a href = "https://scixplorer.org/abs/2020ApJ...897...55P/abstract"> the updated results from 2020</a> using a bigger data set.
+</p>
+
+<p>
+<a href = "#1">Back to the Main menu</a>
+</p>
+
+</menu>
+
+	<br>
+			<font color=blue></font> <a href="#0">Top of the page</a>&nbsp;&nbsp;
+			<font color=blue></font> <a href="index.html">Home</a> 
+
+	<hr>
+	
+<table width=750 border=0 cellpadding=0 cellspacing=0>
+	<tbody>
+	<tr>
+	<td width=10></td>
+	<td valign=top width=72 align=left>
+	<img src="images/Logo_cnrs.png" alt="CNRS" width=55>
+	</td>
+	<td width=10></td>
+	<td valign=top align=left width=280>
+<a href="http://www.cnrs.fr/" class="foot">Centre National de la Recherche Scientifique</a><br>
+<a href="http://apc.u-paris.fr/" class="foot">Laboratoire Astroparticule et Cosmologie</a><br>
+<a href="http://apc.u-paris.fr/en/cosmology/" class="foot">Cosmology Group
+</a>
+	</td>
+	<td width=60 valign=top align=left>
+	<img src="images/logo-apc-square-new.png" alt="APC" width=65>
+	</td>
+	<td width=30></td>
+	<td valign=top align=left class="foot"><b>Contact: </b> Radek Stompor (radek(dot)stompor(at)in2p3(dot)fr)<br><br>
+	&copy; 2026 rs<br>
+	</td>
+	</tr>
+	</tbody>
+</table>
+	
+</div>
+
+</center>
+
+</tr></td>
+</tbody>
+</body>
+</html>
